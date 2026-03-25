@@ -1,0 +1,2 @@
+i want to create a analysis website for understanding IPLT20 India data from 2008 to till date, I need multiple filters over the data to get the desired result. so first find a source to extract the desired data where ball by ball details are available for all IPL matches from 2008 to till date, then create a database to store the data and then create a website to display the data with filters.
+crete a nextjs app for this purpose, use tailwindcss for styling and use shadcn ui for components. always use latest version.
